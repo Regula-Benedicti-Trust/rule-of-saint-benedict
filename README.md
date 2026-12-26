@@ -1,17 +1,13 @@
 # The Rule of Saint Benedict
 
-Benedict of Nursia. Translated and edited by Brian Junyor.
+*A Modern English Translation with Latin Source Texts*
 
-Register edition published by Regula Benedicti Trust. The official register address is https://regulabenedicti.org/library/rule/.
+Benedict of Nursia. Edited by Brian Junyor. Regula Benedicti Trust, Regula Benedicti Library, RBT 001, version 1.2.
 
-## Rights and reuse
+[Library edition](https://regulabenedicti.org/library/rule/v1.2/) · [Version DOI](https://doi.org/10.5281/zenodo.25661728) · [Version 1.1.1](https://regulabenedicti.org/library/rule/v1.1.1/)
 
-© 2026 Brian Junyor. English translation, editorial transcriptions, notes and glossary. Brian Junyor’s editorial material is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Where applicable, the underlying historical Latin remains in the public domain. See the edition for source credits and rights exceptions. Please credit the translator, link the licence and indicate alterations.
+The versioned release includes EPUB, HTML, plain text, TEI XML, a reading PDF, and the source archive. The EPUB ISBN is 979-8-955526-01-0. The hardcover ISBN is 979-8-955526-00-3.
 
-The versioned releases are the citation points. Use the issue tracker to propose a correction, with the passage, edition version and source if relevant.
+The English translation, notes, and original editorial material are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The historical Latin is in the public domain. Linked manuscript images remain under their libraries’ terms.
 
-Version 1.0 DOI: https://doi.org/10.5281/zenodo.24736077.
-
-## Files
-
-\`edition.tei.xml\` contains the machine-readable edition. The v1.0 release provides reading copies and the full source package.
+`edition.tei.xml` is the machine-readable edition. The versioned TEI and source archive match the attached release files. Cite the exact version DOI.

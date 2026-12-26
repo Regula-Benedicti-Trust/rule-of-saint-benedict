@@ -1,25 +1,29 @@
 cff-version: 1.2.0
-message: If you reuse this edition, please cite it as below and indicate any changes.
-title: The Rule of Saint Benedict
+message: "Please cite the exact edition using the version DOI."
+title: "The Rule of Saint Benedict"
 authors:
-- family-names: Junyor
-  given-names: Brian
+  - name: "Benedict of Nursia"
+type: dataset
+version: "1.2"
+doi: "10.5281/zenodo.25661728"
+url: "https://regulabenedicti.org/library/rule/v1.2/"
+repository-code: "https://github.com/Regula-Benedicti-Trust/rule-of-saint-benedict"
 license: CC-BY-4.0
-repository-code: https://github.com/Regula-Benedicti-Trust/rule-of-saint-benedict
-url: https://regulabenedicti.org/library/rule/
 preferred-citation:
   type: book
-  title: The Rule of Saint Benedict
+  title: "The Rule of Saint Benedict: A Modern English Translation with Latin Source Texts"
   authors:
-  - name: Benedict of Nursia
+    - name: "Benedict of Nursia"
+  editors:
+    - family-names: Junyor
+      given-names: Brian
+      orcid: "https://orcid.org/0009-0007-1068-8119"
   translators:
-  - family-names: Junyor
-    given-names: Brian
+    - family-names: Junyor
+      given-names: Brian
+      orcid: "https://orcid.org/0009-0007-1068-8119"
   publisher:
-    name: Regula Benedicti Trust
-  year: 2026
-  url: https://regulabenedicti.org/library/rule/v1.0/
-  doi: 10.5281/zenodo.24736077
-doi: 10.5281/zenodo.24736077
-version: '1.0'
-date-released: '2026-12-02'
+    name: "Regula Benedicti Trust"
+  edition: "1.2"
+  doi: "10.5281/zenodo.25661728"
+  url: "https://regulabenedicti.org/library/rule/v1.2/"
